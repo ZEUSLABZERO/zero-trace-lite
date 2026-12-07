@@ -14,9 +14,7 @@ A free CLI and local MCP server for supported leak patterns in plain-text files�
 
 Python 3.9+ · Standard library only · Local stdio MCP · MIT-licensed Python files
 
-**[Try the browser scanner](https://zero-trace-ship-kit.zeus-lab-global.workers.dev/?utm_source=github_repo)** | **[Get the free download ($0+)](https://zeuslab.gumroad.com/l/zero-trace-lite)** | **[See the full kit ($39 / Team $149)](https://zeuslab.gumroad.com/l/zero-trace-ship-kit)**
-
-**New from ZEUS LAB — [FORMA](https://forma-zero.com/?utm_source=github_repo&utm_content=v55-readme):** live 3D and 4D web works you can launch as your own. The free starter (KAZE, $0) is a scroll-in launch page with every word in one `EDIT` block. MCP: `claude mcp add --transport http forma https://zeuslab-zero.com/mcp`
+**[Try the browser scanner](https://zero-trace-ship-kit.zeus-lab-global.workers.dev/?utm_source=github_repo)** | **[Get the free download ($0+)](https://zeuslab.gumroad.com/l/zero-trace-lite)** | **[See the full kit ($24 / Team $69)](https://zeuslab.gumroad.com/l/zero-trace-ship-kit)**
 
 More from ZEUS LAB: [every product, side by side](https://zero-trace-ship-kit.zeus-lab-global.workers.dev/products/?utm_source=github_repo) · [the studio](https://zero-trace-ship-kit.zeus-lab-global.workers.dev/hq/?utm_source=github_repo) · [free pack ($0): included files and a sample record](https://zeuslab.gumroad.com/l/pre-release-check-pack?utm_source=github_repo)
 
@@ -72,7 +70,7 @@ The result is written to the job summary. The runner needs `python3` (GitHub-hos
 
 ## Lite / Solo / Team
 
-| | Lite (this repository) | Solo $39 | Team $149 |
+| | Lite (this repository) | Solo $24 | Team $69 |
 |---|---|---|---|
 | Report on plain-text files, CLI | ● | ● | ● |
 | Local MCP server | ● (report only) | ● | ● |
